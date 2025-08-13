@@ -1,0 +1,181 @@
+/*global*/
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    font-family:arial;
+}
+p{
+    line-height: 2;
+}
+h2,h3{
+    margin-top:20px;
+    margin-bottom:20px;
+}
+img{
+    max-width:100%;
+}
+a{
+    text-decoration: none;
+    color:white;
+}
+/*utilities*/
+.container{
+    width:80%;
+    margin-left:auto;
+    margin-right:auto;
+}
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    color:white; 
+    margin-bottom:20px;
+    margin-top:20px;
+    text-transform:uppercase;
+    font-size:12px;
+    padding:10px;
+}
+.btn-black{
+    background-color: black
+}
+.btn-orange{
+    background-color: rgb(247, 141, 2);
+}
+/*header*/
+.main-header{
+    background-image:url(./img/banner.jpg);
+    background-size:cover;
+    height:300px;
+    color:white;
+    text-align:center;
+}
+.navigation-bar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 100px;
+    align-items: center;
+}
+.menu a{
+    margin-right: 20px;
+}
+.menu a:hover{
+    font-weight: bold;
+    color:rgb(143, 69, 69);
+}
+
+.main-flex{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.blog-container{
+    width:60%;
+    margin-right: 20px;
+}
+.courses-container{
+    width:40%;
+}
+
+.main-footer{
+    background-color: black;
+    color:white;
+}
+
+.blog-item{
+    border-bottom: 1px solid gray;
+    margin-bottom: 20px;
+
+}
+
+.courses-item{
+    border-bottom: 1px solid gray;
+    margin-bottom: 20px;
+    
+}
+
+/*contact*/
+
+.contact-header{
+    background-color: black;
+    color:white;
+}
+.form-container{
+    display: flex;
+    flex-direction: column ;
+}
+.form-inputs{
+    margin-top: -50px;
+    padding: 20px;
+    background-color: white;
+}
+.input-control{
+    display: flex;
+    margin:20px 0;
+}
+.input-control label{
+    width: 20%;
+}
+.input-control input,
+.input-control textarea{
+    width: 80%;
+    padding:5px;
+    border-radius: 5px;
+    border:1px solid black;
+}
+/*about*/
+.about-item{
+
+    margin-left: 20px;
+    margin-right: 20px;
+    color: black;
+    max-width: 50%;
+    
+
+}
+.about-footer{
+    background-color: black;
+    color:white;
+    
+}
+.about{
+    text-align:center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+
+}
+/*courses*/
+
+.pro-box{
+    margin-left: 100px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+justify-content: center;
+}
+.int-box{
+    margin-left: 100px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+justify-content: center; 
+}
+.beg-box{
+margin-left: 100px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+justify-content: center; 
+}
+.courses-box{
+    display: flex;
+    margin-right: 40px;
+    margin-left: -20px;
+}
+
+
+
+
